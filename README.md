@@ -46,3 +46,4 @@ The static site ends up in `dist/` and can be hosted anywhere (Netlify, Vercel, 
 - `src/Reel.jsx`: a single reel
 - `src/sounds.js`: synthesized sound effects and read-aloud
 - `src/index.css`: all styling (scales with the screen using container query units)
+- `public/icon.svg`: the app icon source; `apple-touch-icon.png`, `icon-192.png` and `icon-512.png` are rendered from it
